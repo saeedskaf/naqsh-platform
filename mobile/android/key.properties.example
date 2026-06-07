@@ -1,0 +1,13 @@
+# Android release signing config.
+# Copy to `key.properties` (which is git-ignored) and fill in your own values.
+#
+# Generate an upload keystore with:
+#   keytool -genkey -v -keystore upload-keystore.jks \
+#     -keyalg RSA -keysize 2048 -validity 10000 -alias upload
+#
+# Without this file, release builds fall back to debug signing automatically.
+
+storePassword=YOUR_STORE_PASSWORD
+keyPassword=YOUR_KEY_PASSWORD
+keyAlias=upload
+storeFile=../upload-keystore.jks

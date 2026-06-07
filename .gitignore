@@ -1,0 +1,118 @@
+# ─────────────────────────────────────────────────────────────────────────────
+# Naqsh monorepo .gitignore  (web = React/Vite, mobile = Flutter)
+# ─────────────────────────────────────────────────────────────────────────────
+
+# ── OS files ──────────────────────────────────────────────────────────────────
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+
+# ── IDE / editor files ────────────────────────────────────────────────────────
+.idea/
+.vscode/
+!.vscode/extensions.json
+*.iml
+*.ipr
+*.iws
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+*.swp
+*~
+
+# ── Accidental copy artifacts (e.g. "file 2.dart", "logo copy.png") ───────────
+* 2
+* 2.*
+*\ 2.*
+* copy
+* copy.*
+
+# ── Secrets / credentials / environment ───────────────────────────────────────
+.env
+.env.*
+!.env.example
+*.pem
+*.jks
+*.keystore
+*.p12
+*.p8
+*.cer
+*.mobileprovision
+key.properties
+**/key.properties
+google-services.json
+**/google-services.json
+GoogleService-Info.plist
+**/GoogleService-Info.plist
+# Local databases (never commit)
+*.sqlite3
+*.sqlite
+*.db
+
+# ── Logs ──────────────────────────────────────────────────────────────────────
+*.log
+logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ═══════════════════════════ web — Node / Vite / React ═══════════════════════
+node_modules/
+web/dist/
+dist/
+dist-ssr/
+*.local
+.cache/
+.vite/
+.eslintcache
+coverage/
+# Internal working notes — not for publication
+web/readme/
+
+# ═══════════════════════════ mobile — Flutter / Dart ═════════════════════════
+**/.dart_tool/
+**/.flutter-plugins
+**/.flutter-plugins-dependencies
+**/.packages
+**/.pub-cache/
+**/.pub/
+**/build/
+**/doc/api/
+.flutter-plugins
+.flutter-plugins-dependencies
+app.*.symbols
+app.*.map.json
+
+# Android
+**/android/.gradle/
+**/android/.kotlin/
+**/android/captures/
+**/android/local.properties
+**/android/app/debug/
+**/android/app/profile/
+**/android/app/release/
+
+# iOS
+**/ios/Pods/
+**/ios/.symlinks/
+**/ios/Flutter/Flutter.framework
+**/ios/Flutter/Flutter.podspec
+**/ios/Flutter/flutter_export_environment.sh
+**/ios/Flutter/ephemeral/
+**/ios/ServiceDefinitions.json
+**/Flutter/App.framework
+**/Flutter/ephemeral/
+**/DerivedData/
+*.xcuserstate
+**/xcuserdata/
+
+# ── Local tool/editor settings ────────────────────────────────────────────────
+**/*.local.json
