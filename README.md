@@ -1,6 +1,6 @@
 <div align="center">
 
-# Naqsh · نقش الابتكار
+# Naqsh
 
 **A content & engagement platform that lets an organization broadcast posts, advertisements, and polls to its members — delivered through a React web app and a native Flutter mobile app over a shared REST API.**
 
@@ -20,7 +20,7 @@
 
 ## Overview
 
-**Naqsh** ("نقش الابتكار", *Naqsh AlIbtikar*) is an Arabic-first, right-to-left platform used by an organization to publish content to its community and to grow membership. Members can read posts and announcements, view advertisements, vote in polls, receive push notifications, and submit "Join Us" membership requests.
+**Naqsh** (*Naqsh AlIbtikar*) is an Arabic-first, right-to-left platform used by an organization to publish content to its community and to grow membership. Members can read posts and announcements, view advertisements, vote in polls, receive push notifications, and submit "Join Us" membership requests.
 
 This repository is a **monorepo containing the two client applications**:
 
